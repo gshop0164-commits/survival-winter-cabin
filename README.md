@@ -1,7 +1,8 @@
 # Pondok Musim Dingin — Survival di Hutan Bersalju
 
-[![rank](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-winter-cabin/rank.svg)](https://make.fun/c/best-survival-game-20261130-2200)
-[![reward](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-winter-cabin/reward.svg)](https://make.fun/c/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-winter-cabin/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-winter-cabin/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 Game survival 2D di hutan bersalju, dibuat untuk bounty make.fun
 **best-survival-game-20261130-2200** ("Make the best survival game", $100).
